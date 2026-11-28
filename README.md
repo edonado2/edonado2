@@ -1,18 +1,23 @@
-# 💫 About Me:
-👋 Hi there, welcome to my GitHub!<br><br>🧑‍💻 I am a passionate developer and love to code.<br>🏆 I strive for excellence in my work and always look for ways to improve.<br>🌱 I enjoy learning new technologies and keeping up with the latest trends in the industry.<br>👨‍👩‍👧‍👦 Collaboration is key for me and I am always open to working with others on exciting projects.<br>💻 My GitHub is filled with a variety of repositories showcasing my skills in different programming languages and technologies.<br>📚 I also contribute to open-source projects to give back to the community and help others.<br>📫 Feel free to reach out to me if you have any questions or would like to collaborate on a project.
+# Ernesto — full-stack developer
 
+I build things end to end: TypeScript and React on the front, Python or Go on the back. Currently looking for full-stack and backend roles.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eddonado/) 
+[LinkedIn](https://www.linkedin.com/in/eddonado/) · [Portfolio](https://fascinating-fenglisu-52fb2d.netlify.app/)
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=edonado2&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=edonado2&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=edonado2&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=edonado2&icon=0&color=0)](https://visitcount.itsvg.in)
+- **[RecallRadar](https://github.com/edonado2/recallradar)** — Python/FastAPI service that watches FDA food recalls and tells people when a product they may have bought was recalled for an undeclared allergen. Real openFDA data, allergen detection, fuzzy brand + state matching, email digests.
+- **[ai-dev-tools](https://github.com/edonado2/ai-dev-tools)** — Go CLI for AI commit messages, code review, test generation and changelogs, shipped with a GitHub Action and Homebrew/npm/Scoop releases.
+- **[TouchyOS](https://github.com/edonado2/touchy-os)** — native macOS app adding touch gestures, window snapping and an on-screen keyboard and trackpad. Swift, with tests.
+- **[Expense tracker](https://github.com/edonado2/expense-tracking-riderapps-employees)** — employee/admin expense reporting with JWT auth, SQLite and spending analytics.
+- **[AgentLint](https://github.com/edonado2/agent-lint)** — zero-dependency linting for agent instruction files, runnable with `npx`.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tools I use
+
+TypeScript · React · Node.js · Python · FastAPI · Go · Swift · SQLite · Docker · GitHub Actions
+
+## How I work
+
+I care about software that actually runs: green builds, tests that mean something, READMEs that explain how to start, and a live demo where one makes sense. On larger changes I use code review and knowledge graphs to keep the architecture legible.
+
+The best way to reach me is LinkedIn, or an issue on any of the repos above.
