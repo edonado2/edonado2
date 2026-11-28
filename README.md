@@ -8,7 +8,7 @@ I build end-to-end products: React and TypeScript on the front, Python and Go on
 
 - [mcp-drift-guard](https://github.com/edonado2/mcp-drift-guard) - Python CLI, GitHub Action, FastAPI API and React viewer that catch breaking MCP tool changes before they ship. [CI](https://github.com/edonado2/mcp-drift-guard/actions)
 - [RecallRadar](https://github.com/edonado2/recallradar) - FastAPI service using live FDA recall data, allergen detection and a browser demo. [Live demo](https://edonado2.github.io/recallradar/)
-- [ai-dev-tools](https://github.com/edonado2/ai-dev-tools) - Go CLI for AI commit messages, code review and changelogs, shipped with a GitHub Action and package releases.
+- [ai-dev-tools](https://github.com/edonado2/ai-dev-tools) - Go CLI for AI commit messages, code review and changelogs, shipped with a GitHub Action and release tooling.
 - [touchy-os](https://github.com/edonado2/touchy-os) - native macOS app with touch gestures, window snapping and an on-screen keyboard and trackpad.
 
 ## What I bring
@@ -19,7 +19,7 @@ I build end-to-end products: React and TypeScript on the front, Python and Go on
 
 ## How I work
 
-I care about software that actually runs: green builds, tests that mean something, READMEs that explain how to start, and a live demo where one makes sense. On larger changes I use code review and knowledge graphs to keep the architecture legible.
+I care about software that actually runs: builds I can verify, tests that mean something, READMEs that explain how to start, and a live demo where one makes sense. On larger changes I use code review and knowledge graphs to keep the architecture legible.
 
 ## Reach me
 
