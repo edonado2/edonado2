@@ -6,7 +6,8 @@ I build things end to end: TypeScript and React on the front, Python or Go on th
 
 ## Selected work
 
-- **[RecallRadar](https://github.com/edonado2/recallradar)** — Python/FastAPI service that watches FDA food recalls and tells people when a product they may have bought was recalled for an undeclared allergen. Real openFDA data, allergen detection, fuzzy brand + state matching, email digests.
+- **[RecallRadar](https://github.com/edonado2/recallradar)** — Python/FastAPI service that watches FDA food recalls and tells people when a product they may have bought was recalled for an undeclared allergen. Real openFDA data, allergen detection, fuzzy brand + state matching, email digests. [Live demo](https://edonado2.github.io/recallradar/)
+- **[AirCheck](https://github.com/edonado2/aircheck)** — answers "should I go outside today?" from live air-quality data, with advice tailored to asthma, children and outdoor exercise. Python CLI plus a keyless browser client. [Live demo](https://edonado2.github.io/aircheck/)
 - **[ai-dev-tools](https://github.com/edonado2/ai-dev-tools)** — Go CLI for AI commit messages, code review, test generation and changelogs, shipped with a GitHub Action and Homebrew/npm/Scoop releases.
 - **[TouchyOS](https://github.com/edonado2/touchy-os)** — native macOS app adding touch gestures, window snapping and an on-screen keyboard and trackpad. Swift, with tests.
 - **[Expense tracker](https://github.com/edonado2/expense-tracking-riderapps-employees)** — employee/admin expense reporting with JWT auth, SQLite and spending analytics.
